@@ -1,0 +1,19 @@
+{
+  "frames": 700,
+  "captured": 700,
+  "failedAttempts": 4,
+  "failedFrames": [
+    237,
+    251,
+    310,
+    354
+  ],
+  "retries": {
+    "237": 1,
+    "251": 1,
+    "310": 1,
+    "354": 1
+  },
+  "worstStreak": 1,
+  "aborted": false
+}
